@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #e0e0e0;   /* Light grey background for neumorphism */
+    font-family: "Montserrat", sans-serif;
+}
+
+.stopwatch{
+    width: 300px;
+    height: 400px;
+    padding: 20px;
+    background: #e0e0e0;
+    border-radius: 20px;
+    box-shadow: 
+        -8px -8px 15px rgba(255,255,255,0.6), /* top-left highlight */
+        8px 8px 15px rgba(0,0,0,0.1),         /* bottom-right shadow */
+        inset 4px 4px 6px rgba(0,0,0,0.05),   /* inner shadow for depth */
+        inset -4px -4px 6px rgba(255,255,255,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.stopwatch:hover{
+    transform: scale(1.05);
+    box-shadow: 
+        -6px -6px 20px rgba(255,255,255,0.7),
+        6px 6px 20px rgba(0,0,0,0.15),
+        inset 4px 4px 6px rgba(0,0,0,0.05),
+        inset -4px -4px 6px rgba(255,255,255,0.5);
+}
+
+#display{
+    font-size: 40px;
+    color: #000000; /* Gradient text alternative */
+    margin-bottom: 30px;
+        background: linear-gradient(135deg, #6A00FF, #FF00A8);
+    color: transparent;
+    -webkit-background-clip: text;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.buttons{
+    display: flex;
+    gap: 15px;
+}
+
+.buttons button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    background: #e0e0e0;
+    box-shadow: 
+        -8px -8px 15px rgba(255,255,255,0.6),
+        8px 8px 15px rgba(0,0,0,0.1),
+        inset 4px 4px 6px rgba(0,0,0,0.05),
+        inset -4px -4px 6px rgba(255,255,255,0.5);
+    font-size: 12px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #6A00FF, #FF00A8);
+    color: transparent;
+    -webkit-background-clip: text;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.buttons button:hover{
+    transform: translateY(-2px);
+    box-shadow: 
+        -4px -4px 10px rgba(255,255,255,0.7),
+        4px 4px 10px rgba(0,0,0,0.15),
+        inset 2px 2px 4px rgba(0,0,0,0.05),
+        inset -2px -2px 4px rgba(255,255,255,0.5);
+    background: linear-gradient(135deg, #8b2bff, #ff42c8);
+    -webkit-background-clip: text;
+    color: transparent;
+}
